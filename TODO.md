@@ -5,4 +5,5 @@ For now, this will just be a notebook for things that are planned for implementa
 - an option for `RIitemparams()` to center item locations to 0
 - an option to manually input category labels for `RItileplot()` and `RIbarstack()` 
 - an option to show numbers in response categories in `RIbarstack()`, and maybe also to input/show response category labels?
-- make sure that labels for figure axes use the same terminology
+- an automated (optional) solution for DIF-variable vectors containing missing values
+- maybe an option to remove respondents with high person fit from LR DIF analysis?
